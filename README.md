@@ -11,6 +11,11 @@ I started as a "temp" in client operations in the finance industry. Seven years 
 - **[Run Your Own AI Chat on Your Mac with LM Studio](https://github.com/michaeldinsmore92/lm-studio-quickstart).** A five-page quickstart for anyone who uses AI chat and wants to try it on their own computer, privately.
 - **[Explore 75 Years of Formula 1](https://github.com/michaeldinsmore92/f1_data_analyzer/blob/main/docs/USER_GUIDE.md).** The user guide for my F1 Data Analyzer, written for someone who has never opened Terminal before.
 
+## Projects
+
+- **[F1 Data Analyzer](https://github.com/michaeldinsmore92/f1_data_analyzer).** 75 seasons of Formula 1 race data go into a SQLite database and come out as charts, with one command.
+- **[Learning Journal](https://github.com/michaeldinsmore92/flask-learning-journal).** A Flask app I first built in 2020 and rebuilt in 2026, with tags, search, logins, 31 tests, and accessibility built to WCAG 2.2 AA.
+
 ## Work with me
 
 I'm open to full-time work as a technical writer, a Python developer, or a software or accessibility tester.
